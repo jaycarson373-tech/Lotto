@@ -1,9 +1,9 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "Job Coin | AI Took Your Job. Come Work For The Coin.",
+  title: "$LOTTO | No Forms. No Filing. Just Winners.",
   description:
-    "Job Coin uses creator fees to buy back JOB and pay verified workers building the coin.",
+    "Official on-chain registry, live prize pool, public record, and holder ticket lookup for the $LOTTO Solana lottery program.",
 };
 
 export default function RootLayout({ children }) {
@@ -13,3 +13,4 @@ export default function RootLayout({ children }) {
     </html>
   );
 }
+
